@@ -37,8 +37,8 @@ const Landingpg = () => {
                 </div>
 
                 {/* content wrapper */}
-                <div className="relative z-10 flex flex-col lg:flex-row items-center justify-between max-w-7xl mx-auto w-full gap-12">
-                    {/* LEFT — text content */}
+                <div className="relative z-10 flex flex-row items-center justify-between max-w-7xl mx-auto w-full gap-12">
+                {/* LEFT — text content */}
                     <div className="flex-1 space-y-6 text-center lg:text-left">
                         <h1 className="text-5xl md:text-6xl lg:text-7xl font-extrabold">
           <span className="text-transparent bg-clip-text bg-gradient-to-r from-teal-400 to-cyan-300">
@@ -79,12 +79,6 @@ const Landingpg = () => {
                             alt="Landing illustration"
                             className="w-full max-w-2xl mx-auto drop-shadow-2xl transform hover:scale-105 transition-transform duration-500"
                         />
-
-                        {/*<img*/}
-                        {/*    src={img}*/}
-                        {/*    alt="Landing illustration"*/}
-                        {/*    className="w-full max-w-2xl mx-auto drop-shadow-2xl transform hover:scale-105 transition-transform duration-500"*/}
-                        {/*/>*/}
 
                     </div>
                 </div>
