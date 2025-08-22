@@ -6,6 +6,7 @@ import land1 from '../assets/land1.png';
 import land2 from '../assets/land2.png';
 import land3 from '../assets/land3.png';
 import land4 from '../assets/land4.png';
+import img from '../assets/img.png';
 
 const Landingpg = () => {
     const navigate = useNavigate();
@@ -28,41 +29,63 @@ const Landingpg = () => {
     return (
         <div className="bg-[#0a0c15] text-gray-200 min-h-screen">
             {/* HERO — starts after fixed navbar */}
-            <section className="relative min-h-screen flex items-center justify-center pt-navbar px-6 overflow-hidden">
+            <section className="relative min-h-screen flex items-center pt-navbar px-6 overflow-hidden">
                 {/* animated orbs */}
                 <div className="absolute inset-0 z-0">
                     <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-teal-500/5 rounded-full blur-3xl animate-pulse"></div>
                     <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-cyan-500/5 rounded-full blur-3xl animate-pulse delay-1000"></div>
                 </div>
-                <div className="relative z-10 max-w-4xl text-center space-y-6">
-                    <h1 className="text-5xl md:text-6xl lg:text-7xl font-extrabold">
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-teal-400 to-cyan-300">
-              Shorten. Track. Share.
-            </span>
-                        <br />
-                        <span className="text-gray-100">All in One Click.</span>
-                    </h1>
-                    <p className="text-lg md:text-xl text-gray-300 max-w-2xl mx-auto">
-                        QwikBit turns unwieldy URLs into sleek, secure links and gives you
-                        real-time insights on a lightning-fast, privacy-first platform.
-                    </p>
-                    <div className="flex flex-col sm:flex-row justify-center gap-4">
-                        <a
-                            href="/register"
-                            onClick={(e) => handleCTAClick(e, '/register')}
-                            className="px-8 py-3.5 bg-gradient-to-r from-teal-600 to-cyan-600 text-white font-semibold rounded-full
-                         hover:from-teal-500 hover:to-cyan-500 transform hover:scale-105 transition-all duration-300
-                         shadow-2xl shadow-teal-900/30 cursor-pointer"
-                        >
-                            Create Short Link
-                        </a>
-                        <a
-                            href="#features"
-                            className="px-8 py-3.5 border border-teal-600/60 text-teal-300 font-semibold rounded-full
-                         hover:bg-teal-600/10 transition-all duration-300"
-                        >
-                            Learn More
-                        </a>
+
+                {/* content wrapper */}
+                <div className="relative z-10 flex flex-col lg:flex-row items-center justify-between max-w-7xl mx-auto w-full gap-12">
+                    {/* LEFT — text content */}
+                    <div className="flex-1 space-y-6 text-center lg:text-left">
+                        <h1 className="text-5xl md:text-6xl lg:text-7xl font-extrabold">
+          <span className="text-transparent bg-clip-text bg-gradient-to-r from-teal-400 to-cyan-300">
+            Shorten Track Share
+          </span>
+                            <br />
+                            <span className="text-gray-100">All in One Click</span>
+                        </h1>
+                        <p className="text-lg md:text-xl text-gray-300 max-w-2xl mx-auto lg:mx-0">
+                            QwikBit turns unwieldy URLs into sleek, secure links and gives you
+                            real-time insights on a lightning-fast, privacy-first platform.
+                        </p>
+
+                        <div className="flex flex-col sm:flex-row justify-center lg:justify-start gap-4">
+                            <a
+                                href="/register"
+                                onClick={(e) => handleCTAClick(e, '/register')}
+                                className="px-8 py-3.5 bg-gradient-to-r from-teal-600 to-cyan-600 text-white font-semibold rounded-full
+              hover:from-teal-500 hover:to-cyan-500 transform hover:scale-105 transition-all duration-300
+              shadow-2xl shadow-teal-900/30 cursor-pointer"
+                            >
+                                Create Short Link
+                            </a>
+                            <a
+                                href="#features"
+                                className="px-8 py-3.5 border border-teal-600/60 text-teal-300 font-semibold rounded-full
+              hover:bg-teal-600/10 transition-all duration-300"
+                            >
+                                Learn More
+                            </a>
+                        </div>
+                    </div>
+
+                    {/* RIGHT — hero image */}
+                    <div className="flex-1 relative">
+                        <img
+                            src={img}
+                            alt="Landing illustration"
+                            className="w-full max-w-2xl mx-auto drop-shadow-2xl transform hover:scale-105 transition-transform duration-500"
+                        />
+
+                        {/*<img*/}
+                        {/*    src={img}*/}
+                        {/*    alt="Landing illustration"*/}
+                        {/*    className="w-full max-w-2xl mx-auto drop-shadow-2xl transform hover:scale-105 transition-transform duration-500"*/}
+                        {/*/>*/}
+
                     </div>
                 </div>
             </section>
